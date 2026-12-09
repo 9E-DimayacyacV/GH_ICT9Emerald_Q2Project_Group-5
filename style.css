@@ -220,18 +220,6 @@ label{
 }
 
    <!-- GABBI STYLE -->
-
-body {
-    background-image: url(courtyard.png);
-     height: 50%;
-     background-position: center;
-     background-repeat: no-repeat;
-     background-size: cover;
-     font-size: 12px;
-     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-     background-attachment: fixed;
-}
-
 img {
 border: 5px solid rgb(13, 110, 253);
 }
